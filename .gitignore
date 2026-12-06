@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e credenciais (tokens do Databricks/GitHub)
+.env
+.env.*
+
+# Databricks e Spark local
+.databricks/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Arquivos de dados gerados localmente (evita subir massa de teste pesada no Git)
+data/
+*.parquet
+*.csv
+*.json
+!tests/**/*.json
+
+# IDEs e Sistema Operacional (Windows / VS Code)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
